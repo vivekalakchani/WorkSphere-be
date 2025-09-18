@@ -1,0 +1,45 @@
+const PERMISSIONS = {
+  MANAGE_USERS: "manage_users",
+  MANAGE_COMPANIES: "manage_companies",
+  MANAGE_JOBS: "manage_jobs",
+  MANAGE_CATEGORIES: "manage_categories",
+  VIEW_REPORTS: "view_reports",
+  MANAGE_SETTINGS: "manage_settings",
+  CREATE_JOB: "create_job",
+  EDIT_JOB: "edit_job",
+  DELETE_JOB: "delete_job",
+  VIEW_APPLICANTS: "view_applicants",
+  MANAGE_COMPANY_PROFILE: "manage_company_profile",
+  SEARCH_JOBS: "search_jobs",
+  APPLY_JOB: "apply_job",
+  MANAGE_PROFILE: "manage_profile",
+  SAVE_JOB: "save_job",
+  VIEW_APPLICATION_STATUS: "view_application_status",
+};
+
+const DEFAULT_ROLE_PERMISSIONS = {
+  admin: [
+    PERMISSIONS.MANAGE_USERS,
+    PERMISSIONS.MANAGE_COMPANIES,
+    PERMISSIONS.MANAGE_JOBS,
+    PERMISSIONS.MANAGE_CATEGORIES,
+    PERMISSIONS.VIEW_REPORTS,
+    PERMISSIONS.MANAGE_SETTINGS,
+  ],
+  company: [
+    PERMISSIONS.CREATE_JOB,
+    PERMISSIONS.EDIT_JOB,
+    PERMISSIONS.DELETE_JOB,
+    PERMISSIONS.VIEW_APPLICANTS,
+    PERMISSIONS.MANAGE_COMPANY_PROFILE,
+  ],
+  user: [
+    PERMISSIONS.SEARCH_JOBS,
+    PERMISSIONS.APPLY_JOB,
+    PERMISSIONS.MANAGE_PROFILE,
+    PERMISSIONS.SAVE_JOB,
+    PERMISSIONS.VIEW_APPLICATION_STATUS,
+  ],
+};
+
+module.exports = { PERMISSIONS, DEFAULT_ROLE_PERMISSIONS };
